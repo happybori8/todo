@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>할 일 관리</title>
+  <link rel="stylesheet" href="./style.css?v=3">
+</head>
+<body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="app-header">
+      <h1>할 일 관리</h1>
+      <p>추가 · 수정 · 삭제를 깔끔하게</p>
+    </header>
+
+    <section class="todo-form-section" aria-label="할 일 입력 영역">
+      <form id="todo-form" class="todo-form">
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="할 일을 입력하세요"
+          maxlength="100"
+          autocomplete="off"
+          required
+        >
+        <button type="submit" id="submit-btn">추가</button>
+      </form>
+      <p id="sync-message" class="sync-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="todo-list-section" aria-label="할 일 목록">
+      <div class="list-top">
+        <strong>나의 할 일</strong>
+        <span id="todo-count">0개</span>
+      </div>
+      <ul id="todo-list" class="todo-list"></ul>
+      <p id="empty-message" class="empty-message">아직 할 일이 없습니다.</p>
+    </section>
+  </main>
+
+  <script type="module" src="./script.js?v=7"></script>
+</body>
+</html>
